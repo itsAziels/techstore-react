@@ -46,7 +46,6 @@ body {
   position: relative;
   text-align: center;
   padding: 120px 20px;
-  /* Ensure this path matches your React public directory asset structure */
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -109,7 +108,7 @@ body {
   content: "";
   display: block;
   width: 90%;
-  height: 1px; /* Fixed sub-pixel issue */
+  height: 1px; 
   background: #4da3ff;
   margin-top: 8px;
   margin-left: 5%;
