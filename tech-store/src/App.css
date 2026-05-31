@@ -1,0 +1,292 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #111827, #0b0b0f);
+  color: white;
+  min-height: 100vh;
+}
+
+/* ===================== */
+/* NAVBAR */
+/* ===================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 30px;
+  background: #111;
+}
+
+.logo {
+  font-weight: bold;
+  color: #4da3ff;
+}
+
+/* NAVBAR LINKS */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  transition: 0.2s;
+}
+
+.navbar a:hover {
+  color: #4da3ff;
+}
+
+/* ===================== */
+/* HERO SECTION */
+/* ===================== */
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 120px 20px;
+  /* Ensure this path matches your React public directory asset structure */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* DARK OVERLAY */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* HERO TEXT ABOVE OVERLAY */
+.hero h1,
+.hero p,
+.hero .btn {
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #4da3ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #1f7fe0;
+}
+
+/* ===================== */
+/* SECTION */
+/* ===================== */
+.section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+}
+
+.section h2::after {
+  content: "";
+  display: block;
+  width: 90%;
+  height: 1px; /* Fixed sub-pixel issue */
+  background: #4da3ff;
+  margin-top: 8px;
+  margin-left: 5%;
+}
+
+.section-subtitle {
+  margin-top: 5px;
+  margin-bottom: 25px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* ===================== */
+/* PRODUCT GRID */
+/* ===================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* PRODUCT CARD */
+.card {
+  display: block;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+  text-decoration: none;
+  color: white;
+}
+
+/* CARD HOVER */
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card a {
+  color: #4da3ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.card a:hover {
+  color: #7dbbff;
+}
+
+/* ===================== */
+/* CONTACT WRAPPER */
+/* ===================== */
+.contact-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  max-width: 1100px;
+  margin: 60px auto;
+  gap: 25px;
+  padding: 20px;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+  min-width: 320px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 35px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.contact-form h3,
+.contact-info h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #4da3ff;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  color: #ccc;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  color: white;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #4da3ff, #1f7fe0);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(31, 127, 224, 0.35);
+}
+
+.contact-form button:active {
+  transform: translateY(0px);
+  box-shadow: 0 6px 15px rgba(31, 127, 224, 0.2);
+}
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: #111;
+  margin-top: 50px;
+  color: #777;
+}
+
+.footer-nav {
+  margin-bottom: 10px;
+}
+
+.footer-nav a {
+  color: #aaa;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-nav a:hover {
+  color: #4da3ff;
+}
+
+@media (max-width: 768px) {
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 80px 15px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .contact-wrapper {
+    flex-direction: column;
+  }
+
+}
